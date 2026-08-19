@@ -1,2 +1,2 @@
-# The-Code-Heaven
-A creative space where ideas turn into code. This repository showcases innovative projects, experiments, and learning explorations in computer science and technology. A hub for continuous learning, clean coding, and sharing knowledge with the developer community.
+# sales-discounts-descriptive-analytics
+Descriptive analytics and data visualization on a sales & discounts dataset using Python, pandas, and matplotlib.
